@@ -1,4 +1,4 @@
-# Hi, I'm Kirollos (Kero) 👋
+# Hi, I'm Kirollos (Kero) 
 
 Full-stack developer in Cairo, Egypt. I build e-commerce stores, web systems and
 automations that real teams use every day, and I'm working toward a career in
